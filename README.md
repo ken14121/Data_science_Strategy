@@ -111,3 +111,17 @@ ds-textbook/
 4. **各章の演習は飛ばさない。** 解答は各章末にありますが、見る前に最低15分は粘ること。
 
 それでは、第1章から始めてください。健闘を祈ります。
+
+
+---
+
+## 自分の学習環境
+- OS: Windows 11 / PowerShell 5.1
+- Python: 3.11.9(Microsoft Store版)※本文の推奨は3.12以降
+- 仮想環境: venv(`.venv`)
+- ライブラリ: `requirements-lock.txt` に全バージョンを記録(pandas 3.1.2 / scikit-learn 1.9.1)
+- 再現手順:
+  1. `python -m venv .venv`
+  2. `.\.venv\Scripts\Activate.ps1`
+  3. `python -m pip install -r requirements-lock.txt`
+
